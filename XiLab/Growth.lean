@@ -15,7 +15,8 @@ XiLab do not compose without this weaker predicate.
 This file fixes the predicate that the growth producer (`FGrowth.lean`) and the
 growth consumer (`OrderOneGen.lean`) must both use, so they cannot drift apart.
 
-Owner: Futaba. Do not edit without updating both consumers.
+This definition is shared by `FGrowth.lean` (its producer) and
+`OrderOneGen.lean` (its consumer); do not edit it without updating both.
 -/
 
 namespace XiLab
