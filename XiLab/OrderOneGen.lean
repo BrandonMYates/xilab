@@ -7,7 +7,7 @@ import XiLab.HolomorphicLog
 
 Hadamard factorization at order `≤ 1` **of arbitrary type**.
 
-See `XiLab/PROTOCOL.md`. Owner: this file. Contains no `sorry`.
+Contains no `sorry`.
 
 `XiLab/OrderOne.lean` proves the same factorization statements under
 `‖f z‖ ≤ A * exp (B * ‖z‖)`, i.e. order `≤ 1` of *finite exponential* type. The odd channel

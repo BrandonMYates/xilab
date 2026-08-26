@@ -3,8 +3,6 @@ import Mathlib
 /-!
 # XiLab.HolomorphicLog
 
-See `XiLab/PROTOCOL.md`. Owner: this file.
-
 # Holomorphic logarithms of nowhere-vanishing entire functions
 
 If `f : ℂ → ℂ` is entire and never zero, then `f = exp ∘ g` for some entire `g`.

@@ -3,8 +3,6 @@ import Mathlib
 /-!
 # XiLab.Kernel — the Riemann–Titchmarsh kernel `Φ` and the odd channel `F`
 
-See `XiLab/PROTOCOL.md`. Owner: this file.
-
 ## Contents
 
 * `XiLab.Phi : ℝ → ℝ` — the kernel

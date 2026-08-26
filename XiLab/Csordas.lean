@@ -6,7 +6,7 @@ import XiLab.Evenness
 /-!
 # XiLab.Csordas — refutation of the Coffey–Csordás log-concavity conjecture
 
-Owner: this file.  Consumes `XiLab/Kernel.lean` (`Phi`, `phiTerm`) and `XiLab/Evenness.lean`
+Consumes `XiLab/Kernel.lean` (`Phi`, `phiTerm`) and `XiLab/Evenness.lean`
 (`T`, `thTerm`, `hasDerivAt_T`, `summable_thTerm_succ`, `Phi_eq_T`, `Phi_even`,
 `hasDerivAt_neg_self`).  There is no `sorry`, no `native_decide`, no custom `axiom` and no
 FRONTIER lemma in this file.

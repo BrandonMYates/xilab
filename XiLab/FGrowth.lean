@@ -6,7 +6,7 @@ import XiLab.GammaBounds
 /-!
 # XiLab.FGrowth — the odd channel `F` has order at most one
 
-See `XiLab/PROTOCOL.md`.  Owner: this file.  This is the *join* between
+This is the *join* between
 `XiLab/Kernel.lean` (which supplies `Φ`, its decay envelope, and entirety of `F`) and
 `XiLab/GammaBounds.lean` (which supplies the Stirling-type `x log x` envelope).
 

@@ -4,7 +4,7 @@ import XiLab.Kernel
 /-!
 # XiLab.Wintner — monotonicity of `Φ` and sine-transform positivity
 
-See `XiLab/PROTOCOL.md`.  Owner: this file.  Consumes `XiLab/Kernel.lean`
+Consumes `XiLab/Kernel.lean`
 (`phiTerm`, `Phi`, `F`, `summable_phiTerm_succ`, `continuous_Phi`, `cast_le_sq`,
 `norm_exp_neg_pi_exp_lt_one`, `abs_Phi_le`, `phiConst`, `integrableOn_of_le_envelope`).
 There is no `sorry`, no `native_decide` and no custom `axiom` in this file, and no FRONTIER

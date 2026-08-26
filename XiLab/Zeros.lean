@@ -8,7 +8,7 @@ import XiLab.Symmetry
 /-!
 # XiLab.Zeros — infinitude of the zero set, and the packaged Theorem 3.3
 
-See `XiLab/PROTOCOL.md`.  Owner: this file.  Consumes `XiLab/Kernel.lean`
+Consumes `XiLab/Kernel.lean`
 (`Phi`, `Phi_pos`, `continuous_Phi`, `integrableOn_Phi_mul_rsinh`, `F`,
 `differentiable_F`), `XiLab/FGrowth.lean` (`hasOrderLeOne_F`, `F_neg`),
 `XiLab/OrderOneGen.lean` (`exists_poly_mul_exp_of_finite_zeros_of_hasOrderLeOne`)

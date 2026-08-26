@@ -6,7 +6,7 @@ import XiLab.Evenness
 /-!
 # XiLab.Symmetry — real-axis nonvanishing, conjugate symmetry, and the zero quartets
 
-See `XiLab/PROTOCOL.md`.  Owner: this file.  Consumes `XiLab/Kernel.lean`
+Consumes `XiLab/Kernel.lean`
 (`Phi_pos`, `integrableOn_Phi_mul_rsinh`, `F`) and `XiLab/FGrowth.lean` (`F_neg`).
 
 ## Main results

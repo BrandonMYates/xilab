@@ -5,7 +5,7 @@ import XiLab.Wintner
 /-!
 # XiLab.Evenness — `Φ` is even, and Wintner's theorem down to the origin
 
-See `XiLab/PROTOCOL.md`.  Owner: this file.  Consumes `XiLab/Kernel.lean` (`phiTerm`, `Phi`,
+Consumes `XiLab/Kernel.lean` (`phiTerm`, `Phi`,
 `cast_le_sq`, `norm_exp_neg_pi_exp_lt_one`, `continuous_Phi`) and `XiLab/Wintner.lean`
 (`phiTerm'`, `hasDerivAt_Phi`, `deriv_Phi`, `deriv_Phi_neg`, `summable_phiTerm'_succ`,
 `le_pi_mul_exp_inv_four_hundred`).  There is no `sorry`, no `native_decide` and no custom

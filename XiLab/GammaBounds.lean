@@ -3,7 +3,6 @@ import Mathlib
 /-!
 # XiLab.GammaBounds — an explicit Stirling-type upper envelope for `Real.Gamma`
 
-See `XiLab/PROTOCOL.md`. Owner: this file.
 -/
 
 namespace XiLab

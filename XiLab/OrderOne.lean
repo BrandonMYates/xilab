@@ -6,8 +6,6 @@ import XiLab.HolomorphicLog
 
 Hadamard factorization at order `≤ 1`, nonvanishing case.
 
-See `XiLab/PROTOCOL.md`. Owner: this file.
-
 The main result is `XiLab.eq_exp_affine_of_order_le_one`: an entire function of order at
 most one with no zeros is `exp` of an affine function.
 
